@@ -4,6 +4,8 @@ import json
 import sys
 import difflib
 
+import utils.transport
+import utils.session
 def get_issues():
     """Fetches open issues using the GitHub CLI (gh)."""
     try:
